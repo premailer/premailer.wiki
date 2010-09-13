@@ -1,0 +1,25 @@
+h3. Usage
+
+<code>premailer [options] inputfile [outputfile] [warningsfile]</code>
+
+h4. Print output to the screen
+
+<code>premailer http://example.com/</code>
+
+h4. Save HTML, plaintext and warnings output to files
+
+<code>premailer http://example.com/ out.html out.txt warnings.txt</code>
+
+h4. Set the link resolving base of a local file and save the HTML results
+
+<code>premailer --base-url=http://example.com/ src.html out.html</code>
+
+h2. Options:
+
+| --base-url, -b | string | Manually set the base URL, useful for local files|
+| --query-string, -q |string | Query string to append to links|
+| --line-length, -l | int | Length of lines when creating plaintext version (default: 65) |
+| --remove-classes, -r | | Remove classes from the HTML document? |
+| --version, -e | | Print version and exit |
+| --help, -h | | Show this message |
+| --verbose, -v: | | |
