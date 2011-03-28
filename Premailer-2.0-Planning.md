@@ -1,6 +1,10 @@
 Premailer's options and interface have gotten pretty gnarly over the years.  I'm planning on cleaning things up significantly for a 2.0 release and looking for input.
 
-Feedback is welcome via GitHub or by e-mail: code@dunae.ca.
+In particular, I'm looking for comments and suggestions on the invocation order and what would work best for your uses.  Method naming suggestions, etc... are also welcome.
+
+Premailer will target Ruby 1.9.2 and aim to have full character encoding support.  Ruby 1.8 will still be supported, but the character encoding support will be much more limited (i.e. only UTF-8).
+
+Feedback is welcome via GitHub, Twitter (@TheCHANGELOG) or by e-mail: code@dunae.ca.
 
 ### Initializing
 
