@@ -1,6 +1,6 @@
 Premailer's options and interface have gotten pretty gnarly over the years.  I'm planning on cleaning things up significantly for a 2.0 release and looking for input.
 
-Feedback is welcome here, or by e-mail: code@dunae.ca.
+Feedback is welcome via GitHub or by e-mail: code@dunae.ca.
 
 ### Initializing
 
