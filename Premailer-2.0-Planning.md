@@ -17,7 +17,6 @@ Instead of trying to guess at the source (IO, raw HTML string, local file path) 
       :verbose => false,
       :debug => false,
       :io_exceptions => false,
-      :adapter => :nokogiri,
       :base_url => nil,
       :encoding => 'ascii-8bit'
     })
@@ -36,7 +35,6 @@ The source param can be:
   <dt>:verbose</dt>   <dd>IO object for message output</dd>
   <dt>:debug</dt>     <dd>IO object for message output</dd>
   <dt>:io_exceptions</dt> <dd>Raise IO exceptions?</dd>
-  <dt>:adapter</dt>       <dd>:nokogiri or :hpricot, default is :nokogiri</dd>
   <dt>:base_url</dt>      <dd>URI object</dd>
   <dt>:encoding</dt>      <dd>The encoding of the source HTML</dd>
   
@@ -60,6 +58,7 @@ All possible options are moved to one of the three output methods so that users 
 #### Make CSS inline
 
     pm.to_inline({
+      :adapter => :nokogiri,
       :remove_classes => false,
       :remove_ids => false,
       :absolute_links => true,
