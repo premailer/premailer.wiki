@@ -92,3 +92,52 @@ This method would only be available after `to_inline` or `to_inline_doc` have be
 
     pm.document
     #> Original Hpricot or Nokogiri document
+
+## Another Concept
+
+Premailer could extend Nokogiri::HTML::Document and move away from Hpricot entirely.
+
+Advantages: easier manipulation of the DOM, easier interop with other scripts, plenty of nice convenience methods for free.
+
+Disadvantages: losing the Hpricot parser.
+
+The flow would look something like this:
+
+    pm = Premailer.new(source, {
+      :verbose => false,
+      :debug => false,
+      :io_exceptions => false,
+      :base_url => nil,
+    })
+    #> Nokogiri::HTML::Document
+    
+    pm.add_css!(source)
+    #> Boolean
+    
+    pm.absolute_links!
+    pm.remove_classes!
+    pm.remove_ids!
+    pm.remove_head_styles!
+    pm.append_qs!('utm_source=email')
+    #> Boolean (document is updated)
+
+    # the main event
+    pm.inline_css!     
+    #> Boolean (document is updated)
+    
+    # output methods inherited from Nokogiri::XML::Node
+    pm.to_s
+    pm.to_xhtml
+    pm.to_html
+    #> String
+
+    # selectors inherited from Nokogiri::XML::Node
+    pm.css(sel)
+    pm.xpath(sel)  
+    
+    pm.to_plaintext(options)
+    #> String
+    
+    # retrieve the unmodified original
+    pm.original
+    #> Nokogiri::HTML::Document
