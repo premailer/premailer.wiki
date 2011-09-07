@@ -13,6 +13,7 @@ Each document will still require its own instance of Premailer.
 
 Instead of trying to guess at the source (IO, raw HTML string, local file path) the constructor will rely on the first param's type.
 
+```ruby
     pm = Premailer.new(source, {
       :verbose => false,
       :debug => false,
@@ -20,6 +21,7 @@ Instead of trying to guess at the source (IO, raw HTML string, local file path) 
       :base_url => nil,
       :encoding => 'ascii-8bit'
     })
+```
 
 #### Source param
 
@@ -57,35 +59,43 @@ All possible options are moved to one of the three output methods so that users 
 
 #### Make CSS inline
 
-    pm.to_inline({
-      :adapter => :nokogiri,
-      :remove_classes => false,
-      :remove_ids => false,
-      :absolute_links => true,
-      :append_query_string => nil || String,
-      :preserve_styles => false
-    })
+```ruby
+  pm.to_inline({
+    :adapter => :nokogiri,
+    :remove_classes => false,
+    :remove_ids => false,
+    :absolute_links => true,
+    :append_query_string => nil || String,
+    :preserve_styles => false
+  })
+```
     #> String of HTML with inline CSS, absolute links, etc...
     
 A Nokogiri or Hpricot document can also be generated for further modification.  The same options as `to_inline` apply to `to_inline_doc`.
 
-    pm.to_inline_doc(options)
+```ruby
+  pm.to_inline_doc(options)
+```
+
     #> Nokogiri or Hpricot document with inline CSS, absolute links, etc...
     
 
 #### Create a plaintext version
 
+```ruby
     pm.to_plaintext({ 
       :line_length => 65
     })
     #> String of plain text
-
+```
 
 #### Get HTML and CSS warnings
 
 This method would only be available after `to_inline` or `to_inline_doc` have been run.
-    
-    pm.warnings({ :warn_level => Warnings::SAFE })
+
+```ruby
+  pm.warnings({ :warn_level => Warnings::SAFE })
+```
     #> Array of CSS and HTML warnings
     
 ### Other public methods
@@ -103,12 +113,15 @@ Disadvantages: losing the Hpricot parser.
 
 The flow would look something like this:
 
+```ruby
     pm = Premailer.new(source, {
       :verbose => false,
       :debug => false,
       :io_exceptions => false,
       :base_url => nil,
     })
+```
+
     #> Nokogiri::HTML::Document
     
     pm.add_css!(source)
