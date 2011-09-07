@@ -6,7 +6,7 @@ I had a little bit of problems on this one, so I wrote a quick installation-guid
 
 Now you can write a little bit of HTML and use the test-script from the readme-file:
 
-<pre>
+```ruby
 require 'rubygems'
 require 'premailer'
 
@@ -26,4 +26,4 @@ fout.close
 premailer.warnings.each do |w|
         puts "#{w[:message]} (#{w[:level]}) may not render properly in #{w[:clients]}"
 end
-</pre>
+```
