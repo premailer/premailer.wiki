@@ -1,8 +1,8 @@
 I had a little bit of problems on this one, so I wrote a quick installation-guide that should get you up-and-running in no time (this is likely to work in most Linux-Distributions but tested only in Ubuntu 9.10):
 
-# Install the required packages: <pre>sudo aptitude install ruby-dev rubygems</pre>
-# Add gemcutter.org to gem-sources: <pre>sudo gem sources -a http://gemcutter.org</pre>
-# Install the gems: <pre>sudo gem install htmlentities premailer</pre>
+1. Install the required packages: <pre>sudo aptitude install ruby-dev rubygems</pre>
+2. Add gemcutter.org to gem-sources: <pre>sudo gem sources -a http://gemcutter.org</pre>
+3. Install the gems: <pre>sudo gem install htmlentities premailer</pre>
 
 Now you can write a little bit of HTML and use the test-script from the readme-file:
 
