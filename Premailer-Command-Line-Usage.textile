@@ -1,25 +1,29 @@
 h3. Usage
 
-<code>premailer [options] inputfile [outputfile] [warningsfile]</code>
+<code>premailer [options] inputfile > outputfile</code>
 
 h4. Print output to the screen
 
 <code>premailer http://example.com/</code>
 
-h4. Save HTML, plaintext and warnings output to files
+h4. Save HTML output to files
 
-<code>premailer http://example.com/ out.html out.txt warnings.txt</code>
+<code>premailer http://example.com/ > out.html</code>
 
 h4. Set the link resolving base of a local file and save the HTML results
 
-<code>premailer --base-url=http://example.com/ src.html out.html</code>
+<code>premailer --base-url=http://example.com/ src.html > out.html</code>
 
 h2. Options:
 
-| --base-url, -b | string | Manually set the base URL, useful for local files|
-| --query-string, -q |string | Query string to append to links|
-| --line-length, -l | int | Length of lines when creating plaintext version (default: 65) |
-| --remove-classes, -r | | Remove classes from the HTML document? |
-| --version, -e | | Print version and exit |
-| --help, -h | | Show this message |
-| --verbose, -v | | Show status messages |
+| <code>--mode</code>, <code>-m</code> | string | Output html or txt|
+| <code>--base-url</code>, <code>-b</code> | string | Manually set the base URL, useful for local files|
+| <code>--query-string</code>, <code>-q</code> |string | Query string to append to links|
+| <code>--css</code> | file | Additional stylesheets|
+| <code>--remove-classes</code>, <code>-r</code> | | Remove HTML classes|
+| <code>--remove-scripts</code>, <code>-j</code> | | Remove &lt;script&gt; elements|
+| <code>--line-length</code>, <code>-l</code> | int | Length of lines when creating plaintext version (default: 65)|
+| <code>--io-exceptions</code>, <code>-d</code> | | Abort on I/O errors|
+| <code>--verbose</code>, <code>-v</code> | | Print additional information at runtime |
+| <code>--help</code>, <code>-?</code> | | Show this message |
+| <code>--version</code>, <code>-V</code> | | Print version and exit |
