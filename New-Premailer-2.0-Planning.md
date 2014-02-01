@@ -1,0 +1,12 @@
+This is the new planning page for version 2.0.0.
+
+If you're willing to contribute, please add your GitHub username to the list (preferably in alphabetical order).
+
+- [@fphilipe](/fphilipe)
+
+## Proposed Changes
+
+- Drop ruby 1.8 support.
+- Drop hpricot support since it's no longer maintained, doesn't support JRuby, and is merely an implementation detail the gem consumer doesn't really care about.
+- Simplify the interface by only doing one thing, accepting an HTML string, a CSS string and inlining it.
+- Extract command line utility into a "plugin" gem premailer-cli.
