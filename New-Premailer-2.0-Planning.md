@@ -1,4 +1,4 @@
-This is the new planning page for version 2.0.0.
+This is the new planning page for version 2.0.0. The old one is still [here](Old-Premailer-2.0-Planning).
 
 If you're willing to contribute, please add your GitHub username to the list (preferably in alphabetical order).
 
