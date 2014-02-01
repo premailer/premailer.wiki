@@ -3,6 +3,7 @@ This is the new planning page for version 2.0.0. The old one is still [here](Old
 If you're willing to contribute, please add your GitHub username to the list (preferably in alphabetical order).
 
 - [@fphilipe](/fphilipe)
+- [@pduersteler](/pduersteler)
 
 ## Proposed Changes
 
