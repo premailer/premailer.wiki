@@ -2,6 +2,7 @@ This is the new planning page for version 2.0.0. The old one is still [here](Old
 
 If you're willing to contribute, please add your GitHub username to the list (preferably in alphabetical order).
 
+- [@elm232](/elm232)
 - [@fphilipe](/fphilipe)
 - [@pduersteler](/pduersteler)
 
@@ -11,3 +12,5 @@ If you're willing to contribute, please add your GitHub username to the list (pr
 - Drop hpricot support since it's no longer maintained, doesn't support JRuby, and is merely an implementation detail the gem consumer doesn't really care about.
 - Simplify the interface by only doing one thing, accepting an HTML string, a CSS string and inlining it.
 - Extract command line utility into a "plugin" gem premailer-cli.
+- Create a "plugin" gem for generating text versions of emails.
+- Create interface for third party plugins to extend Premailer.
