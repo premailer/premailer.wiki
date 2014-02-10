@@ -14,3 +14,4 @@ If you're willing to contribute, please add your GitHub username to the list (pr
 - Extract command line utility into a "plugin" gem premailer-cli.
 - Create a "plugin" gem for generating text versions of emails.
 - Create interface for third party plugins to extend Premailer.
+- Fix special character encoding, ex. leave &mdash, &ndash, &copy, etc. alone (or at least give option to)
