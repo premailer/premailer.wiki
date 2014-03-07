@@ -16,6 +16,7 @@ If you're willing to contribute, please add your GitHub username to the list (pr
     - There are some vagaries around exactly how the CSS should be inlined, HTML Entities, UTF-8 encoding, base URLs, and such that lead to the contradictory mess that exists in 1.8
 - Extract command line utility into a "plugin" gem premailer-cli.
 - Create a "plugin" gem for generating text versions of emails.
+- Remove CSS analysis, or extract into plugin gem.
 - Create interface for third party plugins to extend Premailer.
 - Fix special character encoding, ex. leave &mdash, &ndash, &copy, etc. alone (or at least give option to)
     - Hpricot supported this, but Nokogiri isn't as flexible https://github.com/premailer/premailer/issues/68#issuecomment-2032025
