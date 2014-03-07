@@ -12,6 +12,8 @@ If you're willing to contribute, please add your GitHub username to the list (pr
 - Drop ruby 1.8 support.
 - Drop hpricot support since it's no longer maintained, doesn't support JRuby, and is merely an implementation detail the gem consumer doesn't really care about.
 - Simplify the interface by only doing one thing, accepting an HTML string, a CSS string and inlining it.
+    - The [options currently in 1.8.0](Premailer-Parameters-and-Options) are now documented so we can evaluate what should exist in 2.0
+    - There are some vagaries around exactly how the CSS should be inlined, HTML Entities, UTF-8 encoding, base URLs, and such that lead to the contradictory mess that exists in 1.8
 - Extract command line utility into a "plugin" gem premailer-cli.
 - Create a "plugin" gem for generating text versions of emails.
 - Create interface for third party plugins to extend Premailer.
