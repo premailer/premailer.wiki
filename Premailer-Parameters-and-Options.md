@@ -22,5 +22,6 @@
 * **:include_style_tags** [Boolean] Whether to include css from <tt>style</tt> tags.  Default is true.
 * **:input_encoding** [String] Manually specify the source documents encoding. This is a good idea. Default is ASCII-8BIT.
 * **:replace_html_entities** [Boolean] Convert HTML entities to actual characters. Default is false.
+* **:escape_url_attributes** [Boolean] URL Escapes href, src, and background attributes on elements. Default is true.
 * **:adapter** [Symbol] Which HTML parser to use, either <tt>:nokogiri</tt> or <tt>:hpricot</tt>.  Default is <tt>:hpricot</tt>. 
 * **:output_encoding** [String] Output encoding option for Nokogiri adapter. Should be set to "US-ASCII" to output HTML entities instead of Unicode characters.
