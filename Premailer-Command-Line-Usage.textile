@@ -23,6 +23,7 @@ h2. Options:
 | <code>--remove-classes</code>, <code>-r</code> | | Remove HTML classes|
 | <code>--remove-scripts</code>, <code>-j</code> | | Remove &lt;script&gt; elements|
 | <code>--line-length</code>, <code>-l</code> | int | Length of lines when creating plaintext version (default: 65)|
+| <code>--entities</code>, <code>-e</code> | | Output file with HTML Entities instead of UTF-8 (Nokogiri only)|
 | <code>--io-exceptions</code>, <code>-d</code> | | Abort on I/O errors|
 | <code>--verbose</code>, <code>-v</code> | | Print additional information at runtime |
 | <code>--help</code>, <code>-?</code> | | Show this message |
