@@ -2,6 +2,7 @@ This is the new planning page for version 2.0.0. The old one is still [here](Old
 
 If you're willing to contribute, please add your GitHub username to the list (preferably in alphabetical order).
 
+- [@agis-](/agis-)
 - [@amclin](/amclin)
 - [@thedeerchild](/thedeerchild)
 - [@fphilipe](/fphilipe)
@@ -20,3 +21,4 @@ If you're willing to contribute, please add your GitHub username to the list (pr
 - Create interface for third party plugins to extend Premailer.
 - Fix special character encoding, ex. leave &mdash, &ndash, &copy, etc. alone (or at least give option to)
     - Hpricot supported this, but Nokogiri isn't as flexible https://github.com/premailer/premailer/issues/68#issuecomment-2032025
+- The current `:preserve_styles` option has two responsibilities: the `link rel` stylesheets *and* the `<style>` styles. Break this into two distinct options that can be controlled separately.
