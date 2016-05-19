@@ -7,6 +7,7 @@ If you're willing to contribute, please add your GitHub username to the list (pr
 - [@fphilipe](/fphilipe)
 - [@pduersteler](/pduersteler)
 - [@stujo](/stujo)
+- [@terryyin](/terryyin)
 - [@thedeerchild](/thedeerchild)
 
 ## Proposed Changes
@@ -23,3 +24,4 @@ If you're willing to contribute, please add your GitHub username to the list (pr
 - [ ] Fix special character encoding, ex. leave &mdash, &ndash, &copy, etc. alone (or at least give option to)
     - [ ] Hpricot supported this, but Nokogiri isn't as flexible https://github.com/premailer/premailer/issues/68#issuecomment-2032025
 - [ ] The current `:preserve_styles` option has two responsibilities: the `link rel` stylesheets *and* the `<style>` styles. Break this into two distinct options that can be controlled separately.
+- [ ] An option that automatically fetch images and data-uri as attachments.
