@@ -6,6 +6,7 @@ If you're willing to contribute, please add your GitHub username to the list (pr
 - [@amclin](/amclin)
 - [@breckenedge](/breckenedge)
 - [@dropofwill](/dropofwill)
+- [@ethiraj](/ethirajsrinivasan)
 - [@fphilipe](/fphilipe)
 - [@pduersteler](/pduersteler)
 - [@stujo](/stujo)
