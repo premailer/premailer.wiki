@@ -8,7 +8,7 @@
 * **:link_query_string** [String] A string to append to every <tt>a href=""</tt> link. Do not include the initial <tt>?</tt>.
 * **:base_url** [String] Used to calculate absolute URLs for local files.
 * **:css** [Array(String)] Manually specify CSS stylesheets.
-* **:css_to_attributes** [Boolean] Copy related CSS attributes into HTML attributes (e.g. background-color to bgcolor)
+* **:css_to_attributes** [Boolean] Copy related CSS attributes into HTML attributes (e.g. background-color to bgcolor). Default is true.
 * **:css_string** [String] Pass CSS as a string
 * **:remove_ids** [Boolean] Remove ID attributes whenever possible and convert IDs used as anchors to hashed to avoid collisions in webmail programs.  Default is false.
 * **:remove_classes** [Boolean] Remove class attributes. Default is false.
